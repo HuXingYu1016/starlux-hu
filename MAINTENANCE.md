@@ -5,7 +5,7 @@
 ## 首次发布
 
 1. 用 `HuXingYu1016` 登录 GitHub，创建名为 `starlux-hu` 的公开仓库。
-2. 把 `index.html`、`styles.css` 和这份 `README.md` 上传到仓库根目录。网页上可以用 **Add file → Upload files**，上传后选择 **Commit changes**。也可以用 PyCharm 提交并推送这些文件。
+2. 把 `index.html`、`styles.css` 和这份 `MAINTENANCE.md` 上传到仓库根目录。网页上可以用 **Add file → Upload files**，上传后选择 **Commit changes**。也可以用 PyCharm 提交并推送这些文件。
 3. 在仓库的 **Settings → Pages** 下，选择 **Deploy from a branch**，选 `main` 和 `/(root)`，再点 **Save**。如果文件提交在其他分支，请选择实际存放文件的分支。
 4. 到 **Settings → Pages** 点 **Visit site**。确认页面能打开后，分享 [主页链接](https://huxingyu1016.github.io/starlux-hu/)。[GitHub Pages 官方发布说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
